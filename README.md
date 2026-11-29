@@ -356,6 +356,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [0079-word-search](https://github.com/nipuna1902/DSA-Grind/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/nipuna1902/DSA-Grind/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/nipuna1902/DSA-Grind/tree/master/0257-binary-tree-paths) |
+| [0402-remove-k-digits](https://github.com/nipuna1902/DSA-Grind/tree/master/0402-remove-k-digits) |
 | [0433-minimum-genetic-mutation](https://github.com/nipuna1902/DSA-Grind/tree/master/0433-minimum-genetic-mutation) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/nipuna1902/DSA-Grind/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/nipuna1902/DSA-Grind/tree/master/0451-sort-characters-by-frequency) |
@@ -533,6 +534,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [0143-reorder-list](https://github.com/nipuna1902/DSA-Grind/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nipuna1902/DSA-Grind/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0173-binary-search-tree-iterator](https://github.com/nipuna1902/DSA-Grind/tree/master/0173-binary-search-tree-iterator) |
+| [0402-remove-k-digits](https://github.com/nipuna1902/DSA-Grind/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/nipuna1902/DSA-Grind/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/nipuna1902/DSA-Grind/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nipuna1902/DSA-Grind/tree/master/0503-next-greater-element-ii) |
@@ -549,6 +551,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | ------- |
 | [0042-trapping-rain-water](https://github.com/nipuna1902/DSA-Grind/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/nipuna1902/DSA-Grind/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/nipuna1902/DSA-Grind/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/nipuna1902/DSA-Grind/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/nipuna1902/DSA-Grind/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nipuna1902/DSA-Grind/tree/master/0503-next-greater-element-ii) |
@@ -583,6 +586,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/nipuna1902/DSA-Grind/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/nipuna1902/DSA-Grind/tree/master/0402-remove-k-digits) |
 | [0621-task-scheduler](https://github.com/nipuna1902/DSA-Grind/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/nipuna1902/DSA-Grind/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/nipuna1902/DSA-Grind/tree/master/0846-hand-of-straights) |

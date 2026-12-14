@@ -28,6 +28,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [0047-permutations-ii](https://github.com/nipuna1902/DSA-Grind/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/nipuna1902/DSA-Grind/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/nipuna1902/DSA-Grind/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/nipuna1902/DSA-Grind/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/nipuna1902/DSA-Grind/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/nipuna1902/DSA-Grind/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/nipuna1902/DSA-Grind/tree/master/0066-plus-one) |
@@ -571,6 +572,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [0022-generate-parentheses](https://github.com/nipuna1902/DSA-Grind/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/nipuna1902/DSA-Grind/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nipuna1902/DSA-Grind/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/nipuna1902/DSA-Grind/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/nipuna1902/DSA-Grind/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/nipuna1902/DSA-Grind/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/nipuna1902/DSA-Grind/tree/master/0096-unique-binary-search-trees) |
@@ -591,6 +593,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/nipuna1902/DSA-Grind/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/nipuna1902/DSA-Grind/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/nipuna1902/DSA-Grind/tree/master/0402-remove-k-digits) |
 | [0621-task-scheduler](https://github.com/nipuna1902/DSA-Grind/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/nipuna1902/DSA-Grind/tree/master/0767-reorganize-string) |

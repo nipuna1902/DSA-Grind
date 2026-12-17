@@ -11,17 +11,17 @@
  */
 class Solution {
 public:
-bool ans=true;
-TreeNode* prev=nullptr;
-    void check(TreeNode* root){
-        if(root==nullptr)
+    bool ans=true;
+    TreeNode* prev=nullptr;
+    void check(TreeNode* node){
+        if(node==NULL)
         return;
-        check(root->left);
-        if(prev!=nullptr && prev->val>=root->val){
+        check(node->left);
+        if(prev!=nullptr && prev->val>=node->val){
             ans=false;
         }
-        prev=root;
-        check(root->right);
+        prev=node;
+        check(node->right);
     }
     bool isValidBST(TreeNode* root) {
         check(root);

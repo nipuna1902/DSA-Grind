@@ -881,6 +881,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [1164-product-price-at-a-given-date](https://github.com/nipuna1902/DSA-Grind/tree/master/1164-product-price-at-a-given-date) |
 | [1174-immediate-food-delivery-ii](https://github.com/nipuna1902/DSA-Grind/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/nipuna1902/DSA-Grind/tree/master/1193-monthly-transactions-i) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/nipuna1902/DSA-Grind/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1251-average-selling-price](https://github.com/nipuna1902/DSA-Grind/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/nipuna1902/DSA-Grind/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/nipuna1902/DSA-Grind/tree/master/1378-replace-employee-id-with-the-unique-identifier) |

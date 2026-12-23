@@ -13,7 +13,7 @@ public:
                 else if(tokens[i]=="*")st.push(a*b);
                 else st.push(a/b);
             }
-            else {
+            else{
                 st.push(stoi(tokens[i]));
             }
         }

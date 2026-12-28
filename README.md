@@ -898,6 +898,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [1789-primary-department-for-each-employee](https://github.com/nipuna1902/DSA-Grind/tree/master/1789-primary-department-for-each-employee) |
 | [1907-count-salary-categories](https://github.com/nipuna1902/DSA-Grind/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/nipuna1902/DSA-Grind/tree/master/1934-confirmation-rate) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/nipuna1902/DSA-Grind/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/nipuna1902/DSA-Grind/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Floyd's Cycle Finding Algorithm
 |  |

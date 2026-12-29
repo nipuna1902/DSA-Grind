@@ -6,10 +6,9 @@ public:
             pq.push(gifts[i]);
         }
         while(k--){
-            int largest = pq.top();
+            int largest=pq.top();
             pq.pop();
-            largest = floor(sqrt(largest));
-            pq.push(largest);
+            pq.push(floor(sqrt(largest)));
         }
         long long sum=0;
         while(!pq.empty()){

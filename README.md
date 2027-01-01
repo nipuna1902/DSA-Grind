@@ -523,6 +523,7 @@ I created this repo to **track my learning, store solutions, and stay consistent
 | [0209-minimum-size-subarray-sum](https://github.com/nipuna1902/DSA-Grind/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nipuna1902/DSA-Grind/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/nipuna1902/DSA-Grind/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/nipuna1902/DSA-Grind/tree/master/0278-first-bad-version) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/nipuna1902/DSA-Grind/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0456-132-pattern](https://github.com/nipuna1902/DSA-Grind/tree/master/0456-132-pattern) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nipuna1902/DSA-Grind/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -1037,4 +1038,8 @@ I created this repo to **track my learning, store solutions, and stay consistent
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nipuna1902/DSA-Grind/tree/master/0292-nim-game) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nipuna1902/DSA-Grind/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
